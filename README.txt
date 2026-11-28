@@ -1,17 +1,22 @@
-Pars IT English v0.4.0
-Mobile-first vocational English PWA starter for 11th grade IT students.
+Pars IT English v2.0.0 — Final candidate package
 
-v0.4.0 changes:
-- Added six structured mini-lessons across Hardware, Networks/Software, and Career
-- Expanded vocabulary to include Software, Networking, and Career terms
-- Added Software vocabulary filter
-- Lesson completion XP and progress persistence
-- Updated version display and service-worker cache version
+A mobile-first, offline-capable PWA for 11th grade vocational IT English.
 
-Deploy:
-1. Extract the ZIP.
-2. Upload files to a GitHub repository (root directory).
-3. Import/connect repository in Vercel; framework preset: Other; build command: none; output directory: . (root).
-4. Deploy and open the HTTPS site. Install as a PWA from the browser.
+Includes:
+- 20-topic MEB-aligned learning path across Units 1–3
+- Vocabulary cards, sentence builder, visual lab, technical missions, micro-lessons
+- Browser speech synthesis for listening/pronunciation practice
+- 15-item assessment quiz, topic activities, XP/progress persistence
+- CV draft builder and print/save-to-PDF flow
+- Progress report, exportable JSON progress, reset tool
+- Offline PWA cache and installable icons
 
-Content is a starter alignment and must be validated against the official course module once provided.
+Source mapping is based on the MEB Vocational Foreign Language 11–12 module:
+Unit 1 begins around PDF pages 16–50 (hardware and components); Unit 2 around 51–83
+(software, networks, web, graphics, programming); Unit 3 around 84–110 (CV, job
+application, interview and job offer). Activity wording, scaffolding and diagrams are
+supplementary original material and are not represented as verbatim textbook text.
+
+Run locally: open index.html. For full PWA/offline support use HTTPS or localhost.
+Vercel static deployment: Framework=Other, root=./, build command empty, output directory=.
+No build step or server-side environment is required.
