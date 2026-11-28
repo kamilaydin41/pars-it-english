@@ -1,7 +1,5 @@
-PARS IT ENGLISH v2.1.0 FINAL
+Pars IT English v2.4.0
 
-Mobile-first vocational IT English learning PWA. Includes a MEB source visual lab with 21 cropped page visuals extracted from the supplied Vocational Foreign Language 11-12 course book. The visual lab is searchable and each image is topic-labelled.
+The separate MEB Book Visual Lab/catalog has been removed. Images are shown inside the lesson/topic presentation only, as instructional support. Topic image captions/source page references are removed from lesson screens. Static PWA deployment: upload folder contents to GitHub and deploy to Vercel (Other framework, no build command, output root).
 
-Deploy: Upload the contents of this folder to GitHub. Import repository in Vercel. Framework preset: Other; build command blank; output directory root (.).
-
-This package is prepared for static hosting. Browser/device testing and live deployment still need to be performed in the actual deployment environment.
+Browser end-to-end testing and deployment remain to be completed.
